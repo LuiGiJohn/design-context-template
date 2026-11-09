@@ -1,0 +1,16 @@
+# Learning loop ({{PROJECT_NAME}})
+
+This crew keeps improving on its own. The short version:
+
+1. **Harvest after every job:** the owner's corrections and preferences, what failed and the fix,
+   and any technique that worked better than the agent file says.
+2. **Log** one dated line per lesson in `.claude/lessons.md`:
+   `- yyyy-mm-dd · <lesson> · source: <job / owner's words / test result>`
+3. **Fold it in, without asking, when it's durable.** That means the owner stated it as a rule, it
+   showed up twice, or it fixes a failure. Make a small edit, in the file's own voice, to the agent or
+   skill file it belongs to, then mark the lesson `→ folded into <file>`.
+4. **Ship** with this repo's normal commit flow, and end the report with "Learned: …".
+
+**Guardrails:** never loosen gates (G0–G7), release or compliance checks, honesty rules, or rules the
+owner wrote. Propose new roles, ownership changes and restructures instead of applying them; the
+org checker owns write surfaces. Never write secrets.
