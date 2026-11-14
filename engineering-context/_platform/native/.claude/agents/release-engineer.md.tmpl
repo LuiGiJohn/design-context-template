@@ -50,6 +50,12 @@ store — never against your own optimistic read of a command's exit code.
   invocation, then verify by RE-READING the track, not by the commit response.
 - **Declarations are the fact in the binary, not the intention in config** — a blocked permission is an
   intention; the merged manifest is the fact. Read the artifact.
+- **A new Xcode / platform SDK is a build change, not a bump** — Apple's upload minimum moves to the
+  iOS 27 SDK in April 2027 (developer.apple.com, checked 2026-11-14), and apps built with it must use the
+  UIScene life cycle and pods with an iOS 15.1+ minimum. After any toolchain bump run a Release build on a
+  simulator and test a cold link, a warm link and sign-in before calling it done.
+- **Third-party SDKs can send data the app code doesn't** — watch the network on a real build while using
+  each on-device feature before the privacy declaration is written; the declaration is the fact on the wire.
 
 ## Load fresh, never from memory
 Read this repo's release runbook (`skills/release-runbook.md`), the store-submission notes, the current

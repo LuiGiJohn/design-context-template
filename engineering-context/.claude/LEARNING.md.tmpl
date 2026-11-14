@@ -14,3 +14,13 @@ This crew keeps improving on its own. The short version:
 **Guardrails:** never loosen gates (G0–G7), release or compliance checks, honesty rules, or rules the
 owner wrote. Propose new roles, ownership changes and restructures instead of applying them; the
 org checker owns write surfaces. Never write secrets.
+
+**Habits that paid off in more than one crew (generic):**
+- A brief's facts can be stale: check them against git, the live store and the live surface before acting
+  (a brief named a renamed repo and a branch already merged; a tracker assumed a post had gone out).
+- Before regenerating a committed output, diff the generator's result against what is committed; a
+  generator can be older than a hand-edited output.
+- Never mark a check passed that you didn't run (listening to audio, opening the screen, hitting the URL);
+  write "can't verify" instead.
+- zsh is not bash: quote `"${SHA}:refs/heads/main"` (`:r` is a modifier), brace `${VAR}` in filter strings,
+  and run loops that rely on word-splitting under `bash -c`.
