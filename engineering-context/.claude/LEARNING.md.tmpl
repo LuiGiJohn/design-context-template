@@ -24,3 +24,9 @@ org checker owns write surfaces. Never write secrets.
   write "can't verify" instead.
 - zsh is not bash: quote `"${SHA}:refs/heads/main"` (`:r` is a modifier), brace `${VAR}` in filter strings,
   and run loops that rely on word-splitting under `bash -c`.
+- In a shared checkout, run `git branch --show-current` before committing: pushing a commit from another
+  session's branch carries that session's unpushed work. If the branch isn't the default, or the local
+  default is behind with a dirty tree, commit from a detached worktree off `origin/<default>` and push that sha.
+- Scheduled or overlapping runs can write the same row twice: fetch and diff against origin before writing
+  a tracker row, and drop identical local copies.
+
