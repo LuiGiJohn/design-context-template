@@ -54,6 +54,7 @@ store — never against your own optimistic read of a command's exit code.
   iOS 27 SDK in April 2027 (developer.apple.com, checked 2026-11-14), and apps built with it must use the
   UIScene life cycle and pods with an iOS 15.1+ minimum. After any toolchain bump run a Release build on a
   simulator and test a cold link, a warm link and sign-in before calling it done.
+- **Play moves its target API level every year** — new apps and updates must target within one year of the latest Android release; the Android Developers blog says API 37 (Android 17) by August 2027, with new adaptive-quality tiers from April 2027 (developer.android.com, checked 2026-12-27). Re-read the Play Console target-API page before each release; no single official date was found.
 - **Third-party SDKs can send data the app code doesn't** — watch the network on a real build while using
   each on-device feature before the privacy declaration is written; the declaration is the fact on the wire.
 
